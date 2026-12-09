@@ -6,5 +6,12 @@ const freeGames = [
     "imageUrl": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
     "storeUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
     "freeUntil": "2026-12-10T16:00:00Z"
+  },
+  {
+    "title": "Call of Juarez: Gunslinger",
+    "store": "steam",
+    "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+    "storeUrl": "https://store.steampowered.com/app/204450/",
+    "freeUntil": "2026-12-11T18:00:00Z"
   }
 ];
